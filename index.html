@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Spam Detector Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Spam Detector</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#model-info">Model</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#test-now">Test Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="detection-interface" id="test-now">
+            <div>
+                <h2>Email Classification</h2>
+                <hr>
+            </div>
+            <div class="input-form">
+                <textarea id="email-text" rows="10" placeholder="Enter email content here to check if it's Spam or Ham..."></textarea>
+                <button id="classify-btn">Classify Email</button>
+            </div>
+            <div class="result-display">
+                <h3>Prediction Result: <span id="prediction">Waiting for input...</span></h3>
+                <div class="model-info">
+                    <h3>Simulated Model Accuracy: 97.2%</h3>
+                    <p>*(This classification is based on client-side keyword matching)*</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section" id="model-info">
+            <div class="feature-item">
+                <img src="image/machine-learning.jpg" alt="ML Icon">
+                <h3>Machine Learning Based</h3>
+            </div>
+            <div class="feature-item">
+                <img src="image/text-pre.jpg" alt="Preprocessing Icon">
+                <h3>Advanced Preprocessing</h3>
+            </div>
+            <div class="feature-item">
+                <img src="image/real-time.jpg" alt="Real-time Icon">
+                <h3>Real-time Classification</h3>
+            </div>
+        </section>
+        
+        <section class="model-features">
+            <div class="feature-item">
+                <img src="image/naive-bayes.jpg" alt="Naive Bayes Icon">
+                <h3>Naive Bayes Classifier</h3>
+            </div>
+            <div class="feature-item">
+                <img src="image/vector.jpg" alt="Vectorization Icon">
+                <h3>TF-IDF Vectorization</h3>
+            </div>
+            <div class="feature-item">
+                <img src="image/database.jpg" alt="Database Icon">
+                <h3>Large Training Dataset</h3>
+            </div>
+        </section>
+
+        <section class="other-info">
+            <div class="info-item">
+                <img src="image/nlp.jpg" alt="NLP Icon">
+                <h3>Natural Language Processing</h3>
+            </div>
+            <div class="info-item">
+                <img src="image/stop-words.jpg" alt="Stop Words Icon">
+                <h3>Stop-word Filtering</h3>
+            </div>
+            <div class="info-item">
+                <img src="image/security.jpg" alt="Security Icon">
+                <h3>Enhanced Security</h3>
+            </div>
+        </section>
+
+        <button id="toggle-features">Show More Model Features</button>
+        <div id="extra-features" style="display: none;">
+            <section class="info-section">
+                <div class="feature-item">
+                    <img src="image/extra-feature.jpg" alt="Not available">
+                    <h3>Backend: Python Flask</h3>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Email Spam Detector Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

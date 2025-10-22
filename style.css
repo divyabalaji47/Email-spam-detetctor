@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f5; /* Light background for professionalism */
+}
+
+header {
+    background-color: #007bff; /* Primary blue color */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Classification Interface Section */
+.detection-interface {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.input-form, .result-display {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 45%;
+    min-width: 300px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#email-text {
+    width: 95%;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    resize: vertical;
+}
+
+#classify-btn {
+    background-color: #28a745; /* Green for GO/Classify */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#classify-btn:hover {
+    background-color: #218838;
+}
+
+#prediction { /* Style for the result text */
+    font-weight: bold;
+    background-color: #ffc107; /* Yellow initial state */
+    color: #343a40;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Feature Sections Styling */
+.info-section, .model-features, .other-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.feature-item {
+    background-color: rgba(189, 219, 245, 0.692); /* Light blue background */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    width: 30%;
+    min-width: 250px;
+    margin-bottom: 20px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.feature-item img {
+    max-width: 50%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Toggle Button Styling */
+#toggle-features {
+    display: block;
+    margin: 20px auto;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#toggle-features:hover {
+    background-color: #0056b3;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #343a40;
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .detection-interface {
+        flex-direction: column;
+        align-items: center;
+    }
+    .input-form, .result-display {
+        width: 90%;
+    }
+    .feature-item {
+        width: 45%;
+    }
+}
+@media (max-width: 600px) {
+    .feature-item {
+        width: 90%;
+    }
+}
